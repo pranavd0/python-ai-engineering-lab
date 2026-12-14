@@ -1,0 +1,9 @@
+# Preserve exact raw bytes for all repository files (no EOL normalization)
+* -text
+*.py -text diff=python
+*.ipynb -text
+*.json -text
+*.md -text
+*.txt -text
+*.csv -text
+*.jsonl -text
