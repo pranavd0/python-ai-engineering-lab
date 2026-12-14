@@ -15,6 +15,12 @@ Foundational Python engineering builds clarity in control logic, data representa
 Writing clean, idiomatic Python utilities across algorithmic exercises, modular multi-file helper packages, and foundational file processing tasks.
 
 <!-- implementations:start -->
+## Implemented Topics
+
+- [Fundamentals](fundamentals/)
+- [Input Output](input-output/)
+- [Language Mechanics](language-mechanics/)
+- [Number Operations](number-operations/)
 <!-- implementations:end -->
 
 [Back to README](../README.md) · [Learning Roadmap](../ROADMAP.md) · [Engineering Progress](../PROGRESS.md)
