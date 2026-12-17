@@ -17,9 +17,11 @@ Writing clean, idiomatic Python utilities across algorithmic exercises, modular 
 <!-- implementations:start -->
 ## Implemented Topics
 
+- [Control Flow](control-flow/)
 - [Fundamentals](fundamentals/)
 - [Input Output](input-output/)
 - [Language Mechanics](language-mechanics/)
+- [Modules And Packages](modules-and-packages/)
 - [Number Operations](number-operations/)
 <!-- implementations:end -->
 
